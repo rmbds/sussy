@@ -2,46 +2,26 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<title>тут ничего нет кирюша)))</title>
+<title>кирил</title>
 <style>
-* { margin:0; padding:0; box-sizing:border-box; }
-html,body { height:100%; overflow:hidden; }
 body {
-background: linear-gradient(#0b1d3a 0%, #123c6d 55%, #1b6f9c 100%);
+margin: 0;
+padding: 0;
+background: white;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
 font-family: Arial, sans-serif;
-cursor: default;
 }
 h1 {
-position:absolute; top:7%; width:100%; text-align:center;
-font-size: clamp(28px, 6vw, 72px); font-weight:900; letter-spacing:2px;
-color: white;
-text-shadow: 0 0 12px #ff00c8, 0 0 30px #00e5ff;
-z-index:5; pointer-events:none;
+color: black;
+font-size: 48px;
+text-align: center;
 }
-@keyframes rainbow {
-0%   { color:#ff5252; } 16% { color:#ffb142; } 33% { color:#fff176; }
-50%  { color:#69f0ae; } 66% { color:#40c4ff; } 83% { color:#b388ff; }
-100% { color:#ff5252; }
-}
-@keyframes wobble {
-0%,100% { transform: rotate(-2deg) scale(1); }
-50%     { transform: rotate(2deg) scale(1.04); }
-}
-/* ---- трава снизу ---- */
-#grass {
-position:fixed; left:0; bottom:0; width:100%; height:170px;
-background: url('data:image/gif;base64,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
-... (остальной код без изменений)
 </style>
-<base target="_blank">
 </head>
 <body>
-<h1>тут ничего нет кирюша)))</h1>
-<!-- кот удалён -->
-<div id="grass"></div>
-<img id="dvd" src="data:image/png;base64,..." alt="DVD">
-<script>
-// весь JS код без изменений
-</script>
+<h1>ты сделал это зря кирил тут ничего нет</h1>
 </body>
 </html>
